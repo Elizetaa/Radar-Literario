@@ -13,6 +13,11 @@
             sqlalchemy
             fastapi
         ]))
+        go
+        gopls
+        gotools
+        delve
+        golangci-lint
         dbeaver-bin
         nodejs_26
         ];
